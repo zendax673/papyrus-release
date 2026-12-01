@@ -3,12 +3,6 @@
 (function () {
   // ---- Scroll-spy: running head, current TOC entry, ledger "cited" state ----
   var secs = Array.from(document.querySelectorAll('.sec'));
-  var names = {
-    's-intro': '1 · One Library', 's-library': '2 · Capture & Organize',
-    's-reading': '3 · Read & Annotate', 's-notebooks': '4 · Notebooks',
-    's-evidence': '5 · Projects & Evidence', 's-connect': '6 · Similar Papers & Apple Intelligence',
-    's-method': '7 · Search, Sync & Privacy', 's-export': '8 · Export & Citation'
-  };
   var runSec = document.getElementById('runSec');
   var tocLinks = Array.from(document.querySelectorAll('.toc a'));
 
@@ -16,11 +10,15 @@
     entries.forEach(function (e) {
       if (!e.isIntersecting) return;
       var id = e.target.id;
-      runSec.textContent = names[id] || 'Abstract';
       tocLinks.forEach(function (a) {
         var current = a.getAttribute('href') === '#' + id;
         a.classList.toggle('is-current', current);
-        if (current) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+        if (current) {
+          a.setAttribute('aria-current', 'location');
+          runSec.textContent = a.textContent.trim();
+        } else {
+          a.removeAttribute('aria-current');
+        }
       });
     });
   }, { rootMargin: '-45% 0px -50% 0px' });

@@ -7,11 +7,11 @@
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="color-scheme" content="light dark">
   <script>try{var t=localStorage.getItem('pp-theme');if(t==='light'||t==='dark'){document.documentElement.setAttribute('data-theme',t);document.querySelector('meta[name="color-scheme"]').content=t;}}catch(e){}document.documentElement.classList.add('js');</script>
-  <title>Papyrus — a native research workspace for Mac, iPad, and iPhone</title>
-  <meta name="description" content="Papyrus is a free, native, local-first research workspace for Mac, iPad, and iPhone: import papers from Safari, a link, or a Zotero or Mendeley library, read and annotate PDFs, find similar papers, get on-device key findings with Apple Intelligence, write Markdown + LaTeX notes, gather notes into notebooks, build project evidence, sync via iCloud or WebDAV, and export BibTeX, RIS, or CSL JSON. No account required, no telemetry.">
+  <title>Papyrus 3.0 — Find research. Write with evidence.</title>
+  <meta name="description" content="Search scholarly sources, follow references in the reader, and turn page-linked evidence into a cited manuscript. Papyrus 3.0 for Mac, iPad, and iPhone.">
   <meta name="theme-color" content="#efeee9">
-  <meta property="og:title" content="Papyrus — a research workspace for Mac, iPad, and iPhone">
-  <meta property="og:description" content="A local-first workspace for PDFs, notes, notebooks, projects, citations, sync, and export on Mac, iPad, and iPhone.">
+  <meta property="og:title" content="Papyrus 3.0 — Find research. Write with evidence.">
+  <meta property="og:description" content="A local-first research workspace for the whole path from a question to a cited manuscript.">
   <meta property="og:type" content="website">
   <link rel="canonical" href="https://zendax673.github.io/papyrus-release/">
   <meta property="og:url" content="https://zendax673.github.io/papyrus-release/">
@@ -22,21 +22,21 @@
   <meta property="og:image:alt" content="The Papyrus library window on Mac, with a Nature paper selected.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="apple-itunes-app" content="app-id=6766133716">
-  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/folio-icon.png" type="image/png">
   <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/tokens.css">
   <link rel="stylesheet" href="assets/styles.css">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Papyrus", "description": "A native, local-first research workspace for Mac, iPad, and iPhone: PDF library, reader, Markdown notes, notebooks, project evidence, sync, and BibTeX / RIS / CSL JSON export.", "applicationCategory": "EducationalApplication", "operatingSystem": "macOS 14, iPadOS 17, iOS 17", "softwareVersion": "2.3", "url": "https://zendax673.github.io/papyrus-release/", "downloadUrl": "https://apps.apple.com/app/id6766133716", "image": "https://zendax673.github.io/papyrus-release/assets/og-image.jpg", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "inLanguage": ["en", "fr", "ja", "zh-Hans"]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Papyrus","description":"Find scholarly papers, save page-linked evidence, track new research, and export a cited manuscript with Papyrus.","applicationCategory":"EducationalApplication","operatingSystem":"macOS 14, iPadOS 17, iOS 17","softwareVersion":"3.0","url":"https://zendax673.github.io/papyrus-release/","downloadUrl":"https://apps.apple.com/app/id6766133716","image":"https://zendax673.github.io/papyrus-release/assets/og-image.jpg","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"inLanguage":["en","fr","ja","zh-Hans"]}</script>
 </head>
 <body>
 <a class="skip-link" href="#content">Skip to content</a>
 
 <!-- ===== Running-head rail (replaces the nav bar) ===== -->
 <header class="runhead">
-  <span class="runhead__left"><img src="assets/icon.svg" alt=""><span class="hide-xs">Papyrus&nbsp;·&nbsp;</span><span class="sc">A native research workspace</span></span>
-  <span class="runhead__sec" id="runSec">Abstract</span>
+  <span class="runhead__left"><img src="assets/folio-icon.png" alt=""><span class="hide-xs">Papyrus&nbsp;·&nbsp;</span><span class="sc">A native research workspace</span></span>
+  <span class="runhead__sec" id="runSec">Research workflow</span>
   <span class="runhead__right">
     <a class="runhead__get" href="#availability">Get it ↗</a>
     <button class="runhead__theme" id="themeToggle" type="button">
@@ -52,15 +52,16 @@
   <aside class="paper__margin" aria-label="Contents and references">
     <nav class="toc" aria-label="Sections">
       <div class="toc__head">Contents</div>
-      <a href="#s-intro"><span class="n">1</span>One Library</a>
-      <a href="#s-library"><span class="n">2</span>Capture &amp; Organize</a>
-      <a href="#s-reading"><span class="n">3</span>Read &amp; Annotate</a>
-      <a href="#s-notebooks"><span class="n">4</span>Notebooks</a>
-      <a href="#s-evidence"><span class="n">5</span>Projects &amp; Evidence</a>
-      <a href="#s-connect"><span class="n">6</span>Similar Papers &amp; Apple Intelligence</a>
-      <a href="#s-method"><span class="n">7</span>Search, Sync &amp; Privacy</a>
-      <a href="#s-export"><span class="n">8</span>Export &amp; Citation</a>
-      <a href="#s-widgets"><span class="n">9</span>Widgets</a>
+      <a href="#s-intro">Find Papers</a>
+      <a href="#s-reading">Read and Follow References</a>
+      <a href="#s-evidence">Write with Evidence</a>
+      <a href="#s-watch">Field Watch and Shared Projects</a>
+      <a href="#s-library">Capture and Organize</a>
+      <a href="#s-notebooks">Notebooks</a>
+      <a href="#s-connect">Similar Papers and AI</a>
+      <a href="#s-method">Search, Sync and Privacy</a>
+      <a href="#s-export">Export and Shortcuts</a>
+      <a href="#s-widgets">Widgets</a>
     </nav>
     <nav class="doc-toc doc-toc--secondary" aria-label="Platform pages">
       <div class="toc__head">Platforms</div>
@@ -82,31 +83,23 @@
   <!-- ===== Body ===== -->
   <article class="paper__body">
 
-    <div class="titleblock">
-      <h1 id="content" tabindex="-1" class="paper-title">Papyrus keeps the whole research workflow beside the paper.</h1>
-      <div class="byline">Native for macOS 14+ (Apple Silicon and Intel), iPadOS and iOS 17+</div>
-      <div class="dateline">Version 2.3 on iPhone and iPad, 2.2 on Mac &nbsp;·&nbsp; 2.4 coming soon &nbsp;·&nbsp; free on the App Store<sup class="fnref"><a href="#fn1" id="fnref1">1</a></sup> &nbsp;·&nbsp; <a href="#availability">Availability ↓</a></div>
+    <div class="titleblock folio-titleblock">
+      <img class="folio-icon" src="assets/folio-icon.png" width="96" height="96" alt="">
+      <div class="folio-titleblock__copy">
+        <div class="byline">Papyrus 3.0</div>
+        <h1 id="content" tabindex="-1" class="paper-title">Find research. Write with evidence.</h1>
+        <p>Search for papers, follow citations as you read, and build a manuscript with sources you can check on the page.</p>
+        <div class="folio-hero-actions">
+          <a class="folio-download" href="#availability">Get Papyrus</a>
+          <a href="#s-intro">See the workflow ↓</a>
+        </div>
+        <div class="dateline">Mac, iPad, and iPhone · Free on the App Store<sup class="fnref"><a href="#fn1" id="fnref1">1</a></sup></div>
+      </div>
     </div>
 
-    <section class="abstract">
-      <div class="abstract__label">Abstract</div>
-      <p>Papyrus is a native, local-first workspace for researchers who live with PDFs over time. A paper can enter as a PDF, DOI, arXiv ID, BibTeX or RIS record, straight from a Safari tab, or as part of a whole Zotero or Mendeley library; become a searchable library item with editable metadata; open in a native reader; turn up beside the related papers you already own; collect highlights, annotations, and Markdown + LaTeX notes; gather those notes onto themed notebooks without leaving the papers they belong to; join a project with roles and evidence; then leave as BibTeX, RIS, CSL&nbsp;JSON, Markdown, or a project bundle. On a device with Apple Intelligence, Papyrus can also write a paper's key findings on the device, when you ask. No account is required, and there is no subscription and no telemetry. Your library stays on your device unless you turn on iCloud Sync or configure your own WebDAV sync. The interface reads in English, French, Japanese, and Simplified Chinese, and can be set to any of them independently of the system language.</p>
-    </section>
-
-    <div class="keywords"><b>Keywords —</b> PDF library · Safari import · native reader · Markdown notes · Notebooks · Evidence Board · Smart Collections · Zotero / Mendeley import · Similar Papers · On-device Apple Intelligence · iCloud / WebDAV sync · BibTeX / RIS / CSL JSON · Four interface languages</div>
-
-    <!-- §1 -->
     <section class="sec" id="s-intro">
-      <h2 class="sec__h">One Library</h2>
-      <p><span class="lead-in">A paper should not fragment into separate tools.</span> The PDF, metadata, reading progress, tags, notes, project role, evidence, and citation key all belong to the same object. Papyrus keeps that object coherent from first import through the final export.</p>
-      <p>The example throughout this page follows a single Nature article: <i>A 5.3-million-year-old deep-sea whale necropolis in the Diamantina Zone</i>. The same record appears in the library, opens in the reader, carries Markdown notes, files those notes onto a notebook, supports a project archive, and exports through standard citation formats. The figures here show the Mac; <a href="ipad.html">iPad</a> and <a href="iphone.html">iPhone</a> have pages of their own.</p>
-      <div class="workflow-map" aria-label="Papyrus research workflow">
-        <div><span class="workflow-map__k">Capture</span><span>PDF, DOI, arXiv, BibTeX, RIS, Safari, Zotero, Mendeley</span></div>
-        <div><span class="workflow-map__k">Organize</span><span>Tags, folders, Smart Collections, Projects</span></div>
-        <div><span class="workflow-map__k">Read</span><span>PDF pages, figures, highlights, ink</span></div>
-        <div><span class="workflow-map__k">Write</span><span>Markdown notes, notebooks, claims, evidence</span></div>
-        <div><span class="workflow-map__k">Export</span><span>BibTeX, RIS, CSL JSON, Markdown</span></div>
-      </div>
+      <h2 class="sec__h">Find papers for a research question</h2>
+      <p>Start with a project's question and outline. Literature Review Assistant suggests search terms and ranks results from arXiv, Semantic Scholar, OpenAlex, and Crossref. Each result explains how it relates to the project. Review the list, then add the papers and open-access PDFs you choose.</p>
       <figure class="plate">
         <div class="shot">
           <picture>
@@ -116,24 +109,14 @@
             <img class="screenshot" src="assets/app-captures/mac/library-light.jpg" srcset="assets/app-captures/mac/library-light-900.jpg 900w, assets/app-captures/mac/library-light.jpg 1800w" sizes="(max-width: 900px) calc(100vw - 48px), 1040px" width="1800" height="1064" fetchpriority="high" decoding="async" alt="Papyrus on Mac showing the Nature whale necropolis paper selected in the library with its abstract, Markdown notes, overview metadata, and a Reading card.">
           </picture>
         </div>
-        <figcaption><b>Fig. 1.</b> The library keeps the Nature paper, PDF, metadata, tags, reading state, Markdown notes, and citation key in one record. The Reading card on the right remembers the page you stopped on.</figcaption>
+        <figcaption>The library keeps the Nature paper, PDF, metadata, tags, reading state, Markdown notes, and citation key in one record. The Reading card on the right remembers the page you stopped on.</figcaption>
       </figure>
     </section>
 
-    <!-- §2 -->
-    <section class="sec" id="s-library">
-      <h2 class="sec__h">Capture &amp; Organize</h2>
-      <p><span class="lead-in">Import should produce a usable record,</span> not a cleanup chore. Papyrus accepts PDFs, folders on Mac, DOI and arXiv identifiers, BibTeX, and RIS. It can read embedded PDF metadata, fetch scholarly metadata, and keep field-level provenance so you can see where a title, author list, year, DOI, or abstract came from when sources disagree. After a library-wide refresh, the summary lists which papers changed and which fields moved.</p>
-      <p><span class="lead-in">Scanned papers used to arrive empty.</span> When an opening page carries no extractable text — a photocopied chapter, a raster-only scan — Papyrus reads it with bounded on-device OCR and recovers the title, byline, identifiers, year, and abstract from the image itself. Nothing is uploaded to do it, and OCR-derived fields are marked as such and ranked below publisher metadata, so a reading of the page never outranks a source. An unresolved DOI no longer stops the lookup either: Papyrus falls through to the paper's arXiv, PubMed, or ISBN identifier instead of giving up on the first one that fails.</p>
-      <p>A refresh that changes nothing now says <i>why</i>. Already current, no identifier we can look up, offline, a field you locked against a conflicting source — each is reported as itself rather than as a uniform “Metadata Refreshed”, and a run over many papers shows its progress and can be stopped partway.</p>
-      <p>Safari can hand papers over directly. The bundled <span class="term">Safari extension</span> captures the paper on the current tab — with its PDF when one is available — or saves any PDF, DOI, or arXiv link from the right-click (Mac) or long-press (iPad) menu. It captures from inside your browser session, so a paper behind a publisher sign-in you already have access to saves too, not just open-access files. The popup shows exactly what was captured and offers folder, tag, and project pickers so a paper lands organized instead of joining an inbox pile.</p>
-      <p><span class="lead-in">A library from Zotero or Mendeley comes across whole.</span> A guide — in the Add menu, the File menu on Mac, and the empty Library — walks through Zotero's <i>Export Library…</i> with its files, then imports the exported folder: each paper arrives with its PDF and its tags, and the PDFs are indexed for search. Everything lands in a <span class="term">From Zotero</span> or <span class="term">From Mendeley</span> folder, so the import is easy to find, check, or remove in one go, and importing the same library again uses the same folder. BibTeX markup — case-protecting braces, escapes, LaTeX accents — is decoded rather than kept, Zotero's child notes come across as notes, and authors read in natural order. A <code>.bib</code> on its own now brings its PDFs along when they can be reached, and says plainly when they can't.</p>
-      <p>Organization has several layers because research changes shape over time. <span class="term">Tags</span> describe topics; past fifteen of them, the sidebar and the Filter menu list the ten you use most, and <span class="term">All Tags</span> opens every one with a search field, sorted by use or by name — so the hundreds of publisher keywords a Zotero library brings no longer bury the few you made. <span class="term">Folders</span> keep stable archives, and a paper can live in more than one. <span class="term">Flags</span> give seven colors you can name yourself, each with its own shape so they stay tellable apart at a glance. <span class="term">Smart Collections</span> stay current as saved filters — several values per rule, matched on Any or All. <span class="term">Projects</span> gather papers for a draft, review, or literature archive without forcing the global library to mirror a manuscript outline.</p>
-    </section>
 
-    <!-- §3 -->
     <section class="sec" id="s-reading">
-      <h2 class="sec__h">Read &amp; Annotate</h2>
+      <h2 class="sec__h">Read the paper. Follow its sources.</h2>
+      <p>Tap a reference as you read to look up the cited work and open a copy from your library or the web. A project's Citation Map shows connections between its papers. Save the useful passage as evidence with its page attached.</p>
       <p><span class="lead-in">Reading happens in a native window,</span> not a web viewer embedded in a database. On Mac and iPad you can highlight, underline, strike through, draw freehand ink, leave notes, and set bookmarks. The reader remembers progress and keeps annotations attached to the paper instead of scattering them into a separate notebook.<sup class="fnref"><a href="#fn3" id="fnref3">3</a></sup> Where you stopped, how far in you are, and every page you bookmarked also surface on the paper itself, in the Reading card.</p>
       <p><span class="lead-in">On iPad and iPhone the page can be laid out two ways at once.</span> A Layout Options panel sets the page layout — one column or two-up, with the first page shown alone so spreads line up the way a bound book does — and can split the reader into two panes, side by side or stacked, each holding the same document at a different place. Comparing a figure on page 3 against the discussion on page 14 stops being a scrolling exercise. Search highlights fan out to both panes, and navigation follows whichever pane you touched last.</p>
       <p>Figure-heavy articles need more than a citation key. Papyrus lets the article page, the figure, the reading note, and the eventual claim remain adjacent. A Markdown notes pane renders headings, lists, tables, code, and LaTeX math, so a figure comment or draft-ready interpretation stays beside the source that prompted it.</p>
@@ -146,34 +129,15 @@
             <img class="screenshot" src="assets/app-captures/mac/reader-light.jpg" srcset="assets/app-captures/mac/reader-light-900.jpg 900w, assets/app-captures/mac/reader-light.jpg 1800w" sizes="(max-width: 900px) calc(100vw - 48px), 1040px" width="1800" height="1064" loading="lazy" decoding="async" alt="Mac PDF reader showing the first page of the Nature whale necropolis article with a highlight and the rendered reading note in the inspector.">
           </picture>
         </div>
-        <figcaption><b>Fig. 2.</b> The reader keeps article text, page navigation, annotations, and the paper's reading note in one focused window.</figcaption>
+        <figcaption>The reader keeps article text, page navigation, annotations, and the paper's reading note in one focused window.</figcaption>
       </figure>
     </section>
 
-    <!-- §4 -->
-    <section class="sec" id="s-notebooks">
-      <h2 class="sec__h">Notebooks</h2>
-      <p><span class="lead-in">Notes are written one paper at a time, but they are needed by theme.</span> A notebook is a shelf for a topic, a chapter you are drafting, or a reading group. Filing a note onto one copies nothing and moves nothing: the note still belongs to its paper, still says which paper that is, and one click takes you there — with a way back to the shelf. A note can sit on several shelves at once, so “Optics” and “Chapter 3” never have to fight over it.</p>
-      <p><span class="term">Add Notes…</span> fills a new shelf from what you have already written, with a search field and an unfiled-only filter, so years of notes take moments rather than a note-by-note pass. A shelf can be searched by a note's text or by the paper behind it, and ordered five ways: recently edited, grouped by paper, by title, in your own manual order, or <i>oldest paper first</i> — which reads your own notes forward through the literature, the way a related-work section wants to be written. Select several notes to move, unfile, or trash them together. <span class="term">All Notes</span> lists everything you have written, filed or not, from your very first note.</p>
-      <p>A whole shelf exports as one Markdown document that matches what is on screen — the current order, the current search — and carries a <code>papyrus://</code> link so Hookmark, Obsidian, or a plain text plan can point straight back at it.</p>
-      <figure class="plate">
-        <div class="shot">
-          <picture>
-            <source data-scheme="dark" media="(prefers-color-scheme: dark)" type="image/avif" srcset="assets/app-captures/mac/notebook-dark-900.avif 900w, assets/app-captures/mac/notebook-dark.avif 1800w" sizes="(max-width: 900px) calc(100vw - 48px), 1040px">
-            <source data-scheme="dark" media="(prefers-color-scheme: dark)" srcset="assets/app-captures/mac/notebook-dark-900.jpg 900w, assets/app-captures/mac/notebook-dark.jpg 1800w" sizes="(max-width: 900px) calc(100vw - 48px), 1040px">
-            <source type="image/avif" srcset="assets/app-captures/mac/notebook-light-900.avif 900w, assets/app-captures/mac/notebook-light.avif 1800w" sizes="(max-width: 900px) calc(100vw - 48px), 1040px">
-            <img class="screenshot" src="assets/app-captures/mac/notebook-light.jpg" srcset="assets/app-captures/mac/notebook-light-900.jpg 900w, assets/app-captures/mac/notebook-light.jpg 1800w" sizes="(max-width: 900px) calc(100vw - 48px), 1040px" width="1800" height="1064" loading="lazy" decoding="async" alt="Papyrus on Mac showing the Efficient Sequence Models notebook: three notes drawn from three different papers, each carrying its source paper as a chip.">
-          </picture>
-        </div>
-        <figcaption><b>Fig. 3.</b> One shelf, three papers. Every note wears its source paper as a chip with author and year, so a notebook drawing on a dozen papers stays legible at a glance.</figcaption>
-      </figure>
-    </section>
 
-    <!-- §5 -->
     <section class="sec" id="s-evidence">
-      <h2 class="sec__h">Projects &amp; Evidence</h2>
-      <p><span class="lead-in">Projects turn a library into a working argument.</span> A paper can belong to several projects, and each project can give that paper a different role. The Nature article can be an anchor source in a Diamantina whale-fall archive, while adjacent papers provide ecological context, dating methods, or organism-specific background.</p>
-      <p>The Evidence Board is the place where Papyrus goes beyond storing citations. Each evidence item records the <span class="term">claim</span> you are making, the <span class="term">quote</span> or observation that backs it, your interpretation, the page, the citation key, a section role, and a confidence score. A project starts to read like an argument before the manuscript exists.</p>
+      <h2 class="sec__h">Write with evidence you can trace</h2>
+      <p>The Evidence Board keeps each quote with its paper and page. Build a Theme Map from the evidence, review a proposed related-work section, and choose what to add to your draft. Check Citations takes you back to the passages behind your claims.</p>
+      <p>Preflight points out outline sections that still need evidence. Export the manuscript and its cited bibliography for Pandoc or the writing tools you already use.</p>
       <figure class="plate">
         <div class="shot">
           <picture>
@@ -183,7 +147,7 @@
             <img class="screenshot" src="assets/app-captures/mac/project-light.jpg" srcset="assets/app-captures/mac/project-light-900.jpg 900w, assets/app-captures/mac/project-light.jpg 1800w" sizes="(max-width: 900px) calc(100vw - 48px), 1040px" width="1800" height="1064" loading="lazy" decoding="async" alt="The Whale-Fall Evidence Review project on Mac, with its Papers, Evidence, and Draft tabs and a paper's project role, reading progress, and captured evidence.">
           </picture>
         </div>
-        <figcaption><b>Fig. 4.</b> A project workspace: Papers, Evidence, and Draft each carry their own accent, and a paper's role, reading progress, and captured evidence sit together.</figcaption>
+        <figcaption>The Papers, Evidence, and Draft tabs keep a paper’s role and reading progress beside the evidence you’ve saved.</figcaption>
       </figure>
       <figure class="plate">
         <div class="evidence-figure" role="group" aria-label="Three evidence cards from the Diamantina Whale-Fall Archive project">
@@ -204,7 +168,7 @@
             <span class="ec__chip">[@smith2021abyssalWhaleFalls]</span>
           </div>
         </div>
-        <figcaption><b>Fig. 5.</b> Evidence cards carry section role, page, confidence, and citation key, so the reasoning survives the jump from reading to writing.</figcaption>
+        <figcaption>Evidence cards carry section role, page, confidence, and citation key, so the reasoning survives the jump from reading to writing.</figcaption>
       </figure>
 
       <div class="tbl-wrap">
@@ -221,25 +185,65 @@
       </div>
     </section>
 
-    <!-- §6 -->
+    <section class="sec" id="s-watch">
+      <h2 class="sec__h">Keep up with the field and share a project</h2>
+      <div class="folio-feature-grid">
+        <div>
+          <h3>Field Watch</h3>
+          <p>Turn on a project watch to see a digest of new research and notices when cited papers are corrected or retracted. Review any paper before adding it to the project.</p>
+        </div>
+        <div>
+          <h3>Shared Projects</h3>
+          <p>Invite collaborators through iCloud. Share the project draft, evidence, and bibliography together, with eligible PDFs included when you choose.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="s-library">
+      <h2 class="sec__h">Capture &amp; Organize</h2>
+      <p><span class="lead-in">Import should produce a usable record,</span> not a cleanup chore. Papyrus accepts PDFs, folders on Mac, DOI and arXiv identifiers, BibTeX, and RIS. It can read embedded PDF metadata, fetch scholarly metadata, and keep field-level provenance so you can see where a title, author list, year, DOI, or abstract came from when sources disagree. After a library-wide refresh, the summary lists which papers changed and which fields moved.</p>
+      <p><span class="lead-in">Scanned papers used to arrive empty.</span> When an opening page carries no extractable text — a photocopied chapter, a raster-only scan — Papyrus reads it with bounded on-device OCR and recovers the title, byline, identifiers, year, and abstract from the image itself. Nothing is uploaded to do it, and OCR-derived fields are marked as such and ranked below publisher metadata, so a reading of the page never outranks a source. An unresolved DOI no longer stops the lookup either: Papyrus falls through to the paper's arXiv, PubMed, or ISBN identifier instead of giving up on the first one that fails.</p>
+      <p>A refresh that changes nothing now says <i>why</i>. Already current, no identifier we can look up, offline, a field you locked against a conflicting source — each is reported as itself rather than as a uniform “Metadata Refreshed”, and a run over many papers shows its progress and can be stopped partway.</p>
+      <p>Safari can hand papers over directly. The bundled <span class="term">Safari extension</span> captures the paper on the current tab — with its PDF when one is available — or saves any PDF, DOI, or arXiv link from the right-click (Mac) or long-press (iPad) menu. It captures from inside your browser session, so a paper behind a publisher sign-in you already have access to saves too, not just open-access files. The popup shows exactly what was captured and offers folder, tag, and project pickers so a paper lands organized instead of joining an inbox pile.</p>
+      <p><span class="lead-in">A library from Zotero or Mendeley comes across whole.</span> A guide — in the Add menu, the File menu on Mac, and the empty Library — walks through Zotero's <i>Export Library…</i> with its files, then imports the exported folder: each paper arrives with its PDF and its tags, and the PDFs are indexed for search. Everything lands in a <span class="term">From Zotero</span> or <span class="term">From Mendeley</span> folder, so the import is easy to find, check, or remove in one go, and importing the same library again uses the same folder. BibTeX markup — case-protecting braces, escapes, LaTeX accents — is decoded rather than kept, Zotero's child notes come across as notes, and authors read in natural order. A <code>.bib</code> on its own now brings its PDFs along when they can be reached, and says plainly when they can't.</p>
+      <p>Organization has several layers because research changes shape over time. <span class="term">Tags</span> describe topics; past fifteen of them, the sidebar and the Filter menu list the ten you use most, and <span class="term">All Tags</span> opens every one with a search field, sorted by use or by name — so the hundreds of publisher keywords a Zotero library brings no longer bury the few you made. <span class="term">Folders</span> keep stable archives, and a paper can live in more than one. <span class="term">Flags</span> give seven colors you can name yourself, each with its own shape so they stay tellable apart at a glance. <span class="term">Smart Collections</span> stay current as saved filters — several values per rule, matched on Any or All. <span class="term">Projects</span> gather papers for a draft, review, or literature archive without forcing the global library to mirror a manuscript outline.</p>
+    </section>
+
+    <section class="sec" id="s-notebooks">
+      <h2 class="sec__h">Notebooks</h2>
+      <p><span class="lead-in">Notes are written one paper at a time, but they are needed by theme.</span> A notebook is a shelf for a topic, a chapter you are drafting, or a reading group. Filing a note onto one copies nothing and moves nothing: the note still belongs to its paper, still says which paper that is, and one click takes you there — with a way back to the shelf. A note can sit on several shelves at once, so “Optics” and “Chapter 3” never have to fight over it.</p>
+      <p><span class="term">Add Notes…</span> fills a new shelf from what you have already written, with a search field and an unfiled-only filter, so years of notes take moments rather than a note-by-note pass. A shelf can be searched by a note's text or by the paper behind it, and ordered five ways: recently edited, grouped by paper, by title, in your own manual order, or <i>oldest paper first</i> — which reads your own notes forward through the literature, the way a related-work section wants to be written. Select several notes to move, unfile, or trash them together. <span class="term">All Notes</span> lists everything you have written, filed or not, from your very first note.</p>
+      <p>A whole shelf exports as one Markdown document that matches what is on screen — the current order, the current search — and carries a <code>papyrus://</code> link so Hookmark, Obsidian, or a plain text plan can point straight back at it.</p>
+      <figure class="plate">
+        <div class="shot">
+          <picture>
+            <source data-scheme="dark" media="(prefers-color-scheme: dark)" type="image/avif" srcset="assets/app-captures/mac/notebook-dark-900.avif 900w, assets/app-captures/mac/notebook-dark.avif 1800w" sizes="(max-width: 900px) calc(100vw - 48px), 1040px">
+            <source data-scheme="dark" media="(prefers-color-scheme: dark)" srcset="assets/app-captures/mac/notebook-dark-900.jpg 900w, assets/app-captures/mac/notebook-dark.jpg 1800w" sizes="(max-width: 900px) calc(100vw - 48px), 1040px">
+            <source type="image/avif" srcset="assets/app-captures/mac/notebook-light-900.avif 900w, assets/app-captures/mac/notebook-light.avif 1800w" sizes="(max-width: 900px) calc(100vw - 48px), 1040px">
+            <img class="screenshot" src="assets/app-captures/mac/notebook-light.jpg" srcset="assets/app-captures/mac/notebook-light-900.jpg 900w, assets/app-captures/mac/notebook-light.jpg 1800w" sizes="(max-width: 900px) calc(100vw - 48px), 1040px" width="1800" height="1064" loading="lazy" decoding="async" alt="Papyrus on Mac showing the Efficient Sequence Models notebook: three notes drawn from three different papers, each carrying its source paper as a chip.">
+          </picture>
+        </div>
+        <figcaption>One shelf, three papers. Every note wears its source paper as a chip with author and year, so a notebook drawing on a dozen papers stays legible at a glance.</figcaption>
+      </figure>
+    </section>
+
     <section class="sec" id="s-connect">
       <h2 class="sec__h">Similar Papers &amp; Apple Intelligence</h2>
       <p><span class="lead-in">Every paper lists its neighbours already in your library.</span> The <span class="term">Similar Papers</span> card ranks related papers on the device and gives the reason for each. Opening one on iPad or Mac shows “‹ Back to” the paper you came from, so a trail of jumps can be walked back one step at a time. Below the local list, Papyrus can also suggest related papers <span class="term">From OpenAlex</span> — off until you turn it on, and then it sends only the paper's DOI.<sup class="fnref"><a href="#fn5" id="fnref5">5</a></sup></p>
       <p><span class="lead-in">On a device with Apple Intelligence, the model works on the paper, on the device.</span> A <span class="term">Key Findings</span> card after the abstract writes an overview and three to five findings from the paper's own abstract, introduction, and conclusion, streaming in as it writes. <span class="term">Explain Connections</span> says how the papers on a Similar Papers card relate, and <span class="term">Explain Figure</span> in the reader talks through the figure in front of you; both stream too. Each runs only when you ask. In the background, a few papers at a time and never in Low Power Mode, the same model tags papers with the concepts, methods, and datasets they use, which Similar Papers ranks with.</p>
-      <p>By default all of it runs with Apple's on-device model and the paper's text stays on the device; Papyrus has no AI server of its own. From version 2.4 you can instead choose OpenAI or Anthropic, with your own API key, for Key Findings and Explain Figure. That is off until you set it up, asks before anything is sent, and is described in <a href="privacy.html#ai-provider">Privacy</a>. AI features are not offered on the mainland China App Store. It needs a device that supports Apple Intelligence, with Apple Intelligence turned on; the card says why when it is off or still preparing, and stays hidden on devices that cannot run it. A model can misread a paper, and the card says so — treat its findings as a pointer back into the text, not a substitute for it.</p>
-      <p><span class="term">Ask This Paper</span>, in version 2.3 and later (on iPhone and iPad now, on Mac from 2.4), answers a question about the open paper from its own text, with the quote and page behind every point, and <span class="term">Digest</span> reports its method, data, results, limitations, and future work. It also runs on the device by default; on version 27 systems, United States App Store accounts can choose Apple's Private Cloud Compute for fuller answers, after a notice that shows what is sent.</p>
+      <p>By default all of it runs with Apple's on-device model and the paper's text stays on the device; Papyrus has no AI server of its own. You can also choose OpenAI or Anthropic, with your own API key, for Key Findings and Explain Figure. That is off until you set it up, asks before anything is sent, and is described in <a href="privacy.html#ai-provider">Privacy</a>. AI features are not offered on the mainland China App Store. It needs a device that supports Apple Intelligence, with Apple Intelligence turned on; the card says why when it is off or still preparing, and stays hidden on devices that cannot run it. A model can misread a paper, and the card says so — treat its findings as a pointer back into the text, not a substitute for it.</p>
+      <p><span class="term">Ask This Paper</span> answers a question about the open paper from its own text, with the quote and page behind every point, and <span class="term">Digest</span> reports its method, data, results, limitations, and future work. It also runs on the device by default; when Private Cloud Compute is available, Papyrus shows what will be sent and asks whether to use that route.</p>
     </section>
 
-    <!-- §7 -->
     <section class="sec" id="s-method">
       <h2 class="sec__h">Search, Sync &amp; Privacy</h2>
       <p><span class="lead-in">A research desk has to be searchable and inspectable.</span> Papyrus indexes titles, metadata, notes, annotations, and extracted PDF text so a phrase can lead back to the paper, page, and context where it was useful. The reading queue keeps active work visible, while filters and Smart Collections surface papers by tag, journal, year range, favorite status, flag, document type, or PDF availability.</p>
       <p><span class="lead-in">Local-first is the default,</span> not an add-on. Your library, PDFs, notes, annotations, search index, and project evidence live on your device. No account is required, and there is no telemetry. Network access is limited to actions you choose, such as metadata lookup, OpenAlex suggestions, or sync. iCloud Sync uses your own iCloud account to keep a library current across Mac, iPad, and iPhone — edits made on two devices merge field by field, and tags, folders, notebooks, and project papers combine rather than overwrite — while WebDAV sync remains available for a server destination you control and dated restore points.<sup class="fnref"><a href="#fn3b" id="fnref3b">4</a></sup></p>
     </section>
 
-    <!-- §8 -->
     <section class="sec" id="s-export">
-      <h2 class="sec__h">Export &amp; Citation</h2>
+      <h2 class="sec__h">Export and Shortcuts</h2>
+      <p>Use Siri or Shortcuts to add papers to a project or export the saved manuscript and cited bibliography. The Papyrus CLI and MCP server can also work with project drafts, evidence, and citations.</p>
       <p><span class="lead-in">The exit path is as important as the import path.</span> A single paper, a notebook, or a whole project can leave in an open format: a paper as <span class="term">BibTeX</span>, <span class="term">RIS</span>, or a formatted citation; a notebook as one <span class="term">Markdown</span> document; a project as a bundle with BibTeX, RIS, <span class="term">CSL&nbsp;JSON</span>, and Markdown. Project export can include papers, notes, evidence, citations, and a report that flags missing PDFs, duplicate cite keys, sparse metadata, or unresolved citation problems before you hand work to another tool.</p>
       <p><span class="lead-in">A paper can also be linked to, not just exported.</span> Every paper and every notebook has a permanent <code>papyrus://</code> address — copyable as a plain link or as Markdown, and anchorable to the page you are on. Because the identifier is the paper's sync identity, the link survives renaming, re-tagging, moving between folders, trashing and restoring, even replacing the PDF, and it resolves on every device signed in to your library.</p>
       <p>That is what makes <span class="term">Hookmark</span> work properly: hook a paper to the manuscript section, the task, or the email that sent you to it, and come back to it later on the page you left. Papyrus also answers <code>get-current-item</code> over x-callback-url, so Shortcuts, Alfred, Keyboard Maestro, or Drafts can ask what you are reading right now and get back the title, the link, and the PDF's path. <a href="url-scheme.html">Read the full URL scheme →</a></p>
@@ -273,7 +277,6 @@
     </section>
 
     <!-- Platform pages -->
-    <!-- §9 -->
     <section class="sec" id="s-widgets">
       <h2 class="sec__h">Widgets</h2>
       <p><span class="lead-in">The paper you were reading can wait on the Home Screen.</span> From version 2.4, which is coming soon, a <span class="term">Continue Reading</span> widget shows the paper you last had open, its authors, and how far in you are; tap it and the reader opens on the page you left. A <span class="term">Read Later</span> widget lists what you have lined up, and each title opens its paper. On iPhone and iPad they go on the Home Screen, with a compact Continue Reading for the Lock Screen; on Mac they sit on the desktop or in Notification Center. Each comes in more than one size, in light and dark.</p>
@@ -285,13 +288,13 @@
             <img class="screenshot" src="assets/app-captures/widgets/widgets-light.jpg" width="2012" height="412" loading="lazy" decoding="async" alt="Three Papyrus widgets: a small Continue Reading widget with a paper's title, authors, a progress bar and Page 6 of 14; a medium Continue Reading widget that also lists two other papers in progress; and a medium Read Later widget listing three papers.">
           </picture>
         </div>
-        <figcaption><b>Fig. 6.</b> Continue Reading in two sizes and Read Later, as they appear on a Home Screen or desktop. The gold rule is reading progress.</figcaption>
+        <figcaption>Continue Reading in two sizes and Read Later, as they appear on a Home Screen or desktop. The gold rule is reading progress.</figcaption>
       </figure>
     </section>
 
     <section class="colophon" id="platforms">
       <div class="colophon__label">Three platforms</div>
-      <p>The same library, in the shape each device wants. Every screenshot on these pages comes from the running app, in light and dark.</p>
+      <p>Browse Papyrus on each platform. The screenshots show the app in light and dark.</p>
       <div class="platforms">
         <a class="platform-card" href="mac.html">
           <span class="platform-card__k">macOS 14+</span>
