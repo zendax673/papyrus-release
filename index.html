@@ -99,7 +99,7 @@
 
     <section class="sec" id="s-intro">
       <h2 class="sec__h">Find papers for a research question</h2>
-      <p>Start with a project's question and outline. Literature Review Assistant suggests search terms and ranks results from arXiv, Semantic Scholar, OpenAlex, and Crossref. Each result explains how it relates to the project. Review the list, then add the papers and open-access PDFs you choose.</p>
+      <p>Start with a project's question and outline. Literature Review Assistant suggests search terms and ranks results from arXiv, Semantic Scholar, OpenAlex, Crossref, and Europe PMC. Each result explains how it relates to the project. Review the list, then add the papers and open-access PDFs you choose.</p>
       <figure class="plate">
         <div class="shot">
           <picture>
@@ -117,7 +117,7 @@
     <section class="sec" id="s-reading">
       <h2 class="sec__h">Follow references while you read</h2>
       <p>Tap a reference as you read to look up the cited work and open a copy from your library or the web. A project's Citation Map shows connections between its papers. Save the useful passage as evidence with its page attached.</p>
-      <p><span class="lead-in">Reading happens in a native window,</span> not a web viewer embedded in a database. On Mac and iPad you can highlight, underline, strike through, draw freehand ink, leave notes, and set bookmarks. The reader remembers progress and keeps annotations attached to the paper instead of scattering them into a separate notebook.<sup class="fnref"><a href="#fn3" id="fnref3">3</a></sup> Where you stopped, how far in you are, and every page you bookmarked also surface on the paper itself, in the Reading card.</p>
+      <p><span class="lead-in">Reading happens in a native window,</span> not a web viewer embedded in a database. On Mac and iPad you can highlight, underline, strike through, draw freehand ink, leave notes, and set bookmarks. The reader remembers progress and keeps annotations attached to the paper instead of scattering them into a separate notebook.<sup class="fnref"><a href="#fn2" id="fnref2">2</a></sup> Where you stopped, how far in you are, and every page you bookmarked also surface on the paper itself, in the Reading card.</p>
       <p><span class="lead-in">On iPad and iPhone the page can be laid out two ways at once.</span> A Layout Options panel sets the page layout — one column or two-up, with the first page shown alone so spreads line up the way a bound book does — and can split the reader into two panes, side by side or stacked, each holding the same document at a different place. Comparing a figure on page 3 against the discussion on page 14 stops being a scrolling exercise. Search highlights fan out to both panes, and navigation follows whichever pane you touched last.</p>
       <p>Figure-heavy articles need more than a citation key. Papyrus lets the article page, the figure, the reading note, and the eventual claim remain adjacent. A Markdown notes pane renders headings, lists, tables, code, and LaTeX math, so a figure comment or draft-ready interpretation stays beside the source that prompted it.</p>
       <figure class="plate">
@@ -229,16 +229,16 @@
 
     <section class="sec" id="s-connect">
       <h2 class="sec__h">Similar Papers &amp; Apple Intelligence</h2>
-      <p><span class="lead-in">Every paper lists its neighbours already in your library.</span> The <span class="term">Similar Papers</span> card ranks related papers on the device and gives the reason for each. Opening one on iPad or Mac shows “‹ Back to” the paper you came from, so a trail of jumps can be walked back one step at a time. Below the local list, Papyrus can also suggest related papers <span class="term">From OpenAlex</span> — off until you turn it on, and then it sends only the paper's DOI.<sup class="fnref"><a href="#fn5" id="fnref5">5</a></sup></p>
+      <p><span class="lead-in">Every paper lists its neighbours already in your library.</span> The <span class="term">Similar Papers</span> card ranks related papers on the device and gives the reason for each. Opening one on iPad or Mac shows “‹ Back to” the paper you came from, so a trail of jumps can be walked back one step at a time. Below the local list, Papyrus can also suggest related papers <span class="term">From OpenAlex</span> — off until you turn it on, and then it sends only the paper's DOI.<sup class="fnref"><a href="#fn3" id="fnref3">3</a></sup></p>
       <p><span class="lead-in">On a device with Apple Intelligence, the model works on the paper, on the device.</span> A <span class="term">Key Findings</span> card after the abstract writes an overview and three to five findings from the paper's own abstract, introduction, and conclusion, streaming in as it writes. <span class="term">Explain Connections</span> says how the papers on a Similar Papers card relate, and <span class="term">Explain Figure</span> in the reader talks through the figure in front of you; both stream too. Each runs only when you ask. In the background, a few papers at a time and never in Low Power Mode, the same model tags papers with the concepts, methods, and datasets they use, which Similar Papers ranks with.</p>
-      <p>By default all of it runs with Apple's on-device model and the paper's text stays on the device; Papyrus has no AI server of its own. You can also choose OpenAI or Anthropic, with your own API key, for Key Findings and Explain Figure. That is off until you set it up, asks before anything is sent, and is described in <a href="privacy.html#ai-provider">Privacy</a>. AI features are not offered on the mainland China App Store. It needs a device that supports Apple Intelligence, with Apple Intelligence turned on; the card says why when it is off or still preparing, and stays hidden on devices that cannot run it. A model can misread a paper, and the card says so — treat its findings as a pointer back into the text, not a substitute for it.</p>
-      <p><span class="term">Ask This Paper</span> answers a question about the open paper from its own text, with the quote and page behind every point, and <span class="term">Digest</span> reports its method, data, results, limitations, and future work. It also runs on the device by default; when Private Cloud Compute is available, Papyrus shows what will be sent and asks whether to use that route.</p>
+      <p>By default all of it runs with Apple's on-device model and the paper's text stays on the device; Papyrus has no AI server of its own. You can also choose OpenAI or Anthropic, with your own API key, for Ask This Paper, Digest, Key Findings, Explain Figure, Projects AI, and Literature Review. That is off until you set it up, asks before anything is sent, and is described in <a href="privacy.html#ai-provider">Privacy</a>. AI features are not offered on the mainland China App Store. It needs a device that supports Apple Intelligence, with Apple Intelligence turned on; the card says why when it is off or still preparing, and stays hidden on devices that cannot run it. A model can misread a paper, and the card says so — treat its findings as a pointer back into the text, not a substitute for it.</p>
+      <p><span class="term">Ask This Paper</span> answers a question about the open paper from its own text, with the quote and page behind every point, and <span class="term">Digest</span> reports its method, data, results, limitations, and future work. It runs on the device by default, or through OpenAI or Anthropic with your own API key if you enable that route.</p>
     </section>
 
     <section class="sec" id="s-method">
       <h2 class="sec__h">Search, Sync &amp; Privacy</h2>
       <p><span class="lead-in">A research desk has to be searchable and inspectable.</span> Papyrus indexes titles, metadata, notes, annotations, and extracted PDF text so a phrase can lead back to the paper, page, and context where it was useful. The reading queue keeps active work visible, while filters and Smart Collections surface papers by tag, journal, year range, favorite status, flag, document type, or PDF availability.</p>
-      <p><span class="lead-in">Local-first is the default,</span> not an add-on. Your library, PDFs, notes, annotations, search index, and project evidence live on your device. No account is required, and Papyrus itself collects no telemetry. Network access is limited to actions you choose, such as metadata lookup, OpenAlex suggestions, sync, or a Field Watch you turn on. iCloud Sync uses your own iCloud account to keep a library current across Mac, iPad, and iPhone — edits made on two devices merge field by field, and tags, folders, notebooks, and project papers combine rather than overwrite — while WebDAV sync remains available for a server destination you control and dated restore points.<sup class="fnref"><a href="#fn3b" id="fnref3b">4</a></sup></p>
+      <p><span class="lead-in">Local-first is the default,</span> not an add-on. Your library, PDFs, notes, annotations, search index, and project evidence live on your device. No account is required, and Papyrus itself collects no telemetry. Network access is limited to actions you choose, such as metadata lookup, OpenAlex suggestions, sync, or a Field Watch you turn on. iCloud Sync uses your own iCloud account to keep a library current across Mac, iPad, and iPhone — edits made on two devices merge field by field, and tags, folders, notebooks, and project papers combine rather than overwrite — while WebDAV sync remains available for a server destination you control and dated restore points.<sup class="fnref"><a href="#fn4" id="fnref4">4</a></sup></p>
     </section>
 
     <section class="sec" id="s-export">
@@ -321,10 +321,10 @@
     <section class="footnotes" aria-label="Footnotes">
       <ol>
         <li id="fn1"><sup>1</sup>&nbsp;Free on the Mac App Store and the App Store for iPhone and iPad — every feature included, no purchase, no subscription. <a class="back" href="#fnref1">↩</a></li>
-        <li id="fn2"><sup>2</sup>&nbsp;The public beta is distributed through Apple's external TestFlight program. <a class="back" href="#fnref2">↩</a></li>
-        <li id="fn3"><sup>3</sup>&nbsp;Annotation tools: highlight, underline, strikethrough, freehand ink, notes, and bookmarks. Notes are Markdown with LaTeX math. <a class="back" href="#fnref3">↩</a></li>
-        <li id="fn3b"><sup>4</sup>&nbsp;Sync is optional. iCloud Sync uses your Apple ID and iCloud account; WebDAV sync uses a destination you control. Both can stay off. <a class="back" href="#fnref3b">↩</a></li>
-        <li id="fn5"><sup>5</sup>&nbsp;OpenAlex suggestions are off by default and ask before they turn on. When on, Papyrus sends the DOI of the paper you are viewing to OpenAlex (api.openalex.org), with your contact email if you set one in Settings; titles, abstracts, notes, and the rest of the library stay on the device. See <a href="privacy.html#network">Privacy</a>. <a class="back" href="#fnref5">↩</a></li>
+        <li id="fn2"><sup>2</sup>&nbsp;Annotation tools: highlight, underline, strikethrough, freehand ink, notes, and bookmarks. Notes are Markdown with LaTeX math. <a class="back" href="#fnref2">↩</a></li>
+        <li id="fn3"><sup>3</sup>&nbsp;OpenAlex suggestions are off by default and ask before they turn on. When on, Papyrus sends the DOI of the paper you are viewing to OpenAlex (api.openalex.org), with your contact email if you set one in Settings; titles, abstracts, notes, and the rest of the library stay on the device. See <a href="privacy.html#network">Privacy</a>. <a class="back" href="#fnref3">↩</a></li>
+        <li id="fn4"><sup>4</sup>&nbsp;Sync is optional. iCloud Sync uses your Apple ID and iCloud account; WebDAV sync uses a destination you control. Both can stay off. <a class="back" href="#fnref4">↩</a></li>
+        <li id="fn5"><sup>5</sup>&nbsp;The public beta is distributed through Apple's external TestFlight program. <a class="back" href="#fnref5">↩</a></li>
       </ol>
     </section>
 
@@ -345,7 +345,7 @@
           <span class="badge-note">iPhone &amp; iPad</span>
         </a>
       </div>
-      <p class="testflight-line">Testing a pre-release build? <a href="https://testflight.apple.com/join/kWP3kCGs" target="_blank" rel="noopener">Join the public TestFlight beta ↗</a><sup class="fnref"><a href="#fn2" id="fnref2">2</a></sup></p>
+      <p class="testflight-line">Testing a pre-release build? <a href="https://testflight.apple.com/join/kWP3kCGs" target="_blank" rel="noopener">Join the public TestFlight beta ↗</a><sup class="fnref"><a href="#fn5" id="fnref5">5</a></sup></p>
     </section>
 
     <!-- References -->
@@ -357,6 +357,7 @@
         <li>Papyrus. <a href="url-scheme.html">Hookmark &amp; the <code>papyrus://</code> URL scheme.</a> Paper links, page anchors, notebook links, x-callback-url.</li>
         <li>Papyrus. <a href="support.html">Support &amp; FAQ.</a></li>
         <li>Papyrus. <a href="privacy.html">Privacy.</a> Local-first; no account; no telemetry collected by Papyrus.</li>
+        <li>Papyrus. <a href="terms.html">Terms of Use.</a></li>
         <li>Papyrus. <a href="https://github.com/zendax673/papyrus-release/blob/main/CHANGELOG.md" target="_blank" rel="noopener">Changelog.</a></li>
       </ol>
       <pre class="bibblock" id="bibblock"><span class="tk">@article</span>{<span class="ky">peng2026whaleNecropolis</span>, title={A 5.3-million-year-old deep-sea whale necropolis in the Diamantina Zone}, author={Peng, Xiaotong and Zhou, Peng and Song, Xikun and Bianucci, Giovanni and others}, journal={Nature}, doi={10.1038/s41586-026-10546-z}, year={2026}}

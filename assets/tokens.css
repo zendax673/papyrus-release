@@ -38,9 +38,9 @@
   /* ---------- Brand accents (UNCHANGED from the app) ---------- */
   --pp-gold:         #C8922A;  /* primary accent — claim / pins       */
   --pp-gold-hover:   #D4A23A;
-  --pp-gold-deep:    #9A6F12;  /* gold text on cream (AA-safe)        */
-  --pp-blue:         #0071E3;  /* citation chips + links ONLY         */
-  --pp-blue-deep:    #005BBF;
+  --pp-gold-deep:    #7C570A;  /* gold text on desk/card (≥5.7:1 AA)  */
+  --pp-blue:         #2C4C7E;  /* citation chips + links (≥7.4:1 AA)  */
+  --pp-blue-deep:    #1E375E;
 
   /* ---------- Seven-section spectrum == ProjectEvidenceSection ---------- */
   --pp-claim:        #C8922A;  /* Claim         */

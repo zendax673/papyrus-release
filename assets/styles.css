@@ -598,20 +598,36 @@ kbd { display: inline-flex; align-items: center; min-width: 18px; height: 18px; 
 @media (max-width: 560px) {
   /* Three phones across a 375pt screen is ~110px each — unreadable. */
   figure.plate.three-up { grid-template-columns: 1fr; }
-  .runhead__plat { display: none; }
+  .runhead__plat { display: inline-flex; gap: 8px; font-size: 11px; }
   body { font-size: 1rem; }
-  .runhead { padding: 0 12px; gap: 10px; }
+  .runhead { padding: 0 12px; gap: 8px; min-height: 44px; height: auto; }
   .runhead__left span.hide-xs { display: none; }
   .runhead__left { min-width: 0; overflow: hidden; }
   .runhead__sec { display: none; }
-  .runhead__right { gap: 10px; }
+  .runhead__right { gap: 8px; }
   .toc { columns: 1; }
   .doc-toc { columns: 1; }
   .workflow-map { grid-template-columns: 1fr; }
   .doc-grid { grid-template-columns: 1fr; }
   .store-row { align-items: flex-start; }
 }
+@media (pointer: coarse), (max-width: 560px) {
+  .runhead__theme, .zoom, .lightbox__close, .copyblock__btn { min-inline-size: 44px; min-block-size: 44px; }
+  .runhead__get { min-block-size: 44px; display: inline-flex; align-items: center; }
+}
 @media (prefers-reduced-motion: reduce) { .ledger-margin__item { transition: none; } }
+@media (prefers-reduced-transparency: reduce) {
+  .runhead, .zoom {
+    background: var(--pp-desk);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
+.sec p a, .doc-section p a, .doc-card a, .abstract a, .footnotes a, .refs a {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+  text-decoration-thickness: 1px;
+}
 
 /* Command blocks with a Copy button (site.js adds the wrapper and button). */
 .copyblock { position: relative; }

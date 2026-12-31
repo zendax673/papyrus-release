@@ -55,6 +55,7 @@ Papyrus currently uses:
 - arXiv
 - Semantic Scholar
 - OpenAlex
+- Europe PMC
 - OpenLibrary
 - NCBI / PubMed / PMC identifier services
 - Zenodo

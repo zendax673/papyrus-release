@@ -7,6 +7,26 @@ and this project follows semantic versioning when tagged releases begin.
 
 ## [Unreleased]
 
+## [3.0] - 2026-12-31
+
+### Added
+
+- **Search Online & Library Access.** Search arXiv, Semantic Scholar, OpenAlex, Crossref, and Europe PMC, add selected papers and open-access PDFs, and optionally configure Library Access publisher keys or institutional sign-in.
+- **Reference-aware Reader.** Follow a paper’s references while reading, see which cited works are already in your library, open or save related papers, and explore how project sources connect in Citation Map.
+- **Literature Review Assistant.** Start from a project’s research question and outline, review a ranked reading list, collect verbatim page-linked evidence, and approve a cited related-work draft.
+- **Field Watch.** Follow new research with an editable project watch, read daily digests explaining why each paper matters, and receive Crossref correction and retraction notices for cited papers.
+- **Project AI & writing workflow.** Ask This Project, Write from Evidence, Check Citations, Theme Map synthesis, Gaps Preflight, IMRaD template, pandoc-ready cited manuscript export, and Siri / Shortcuts actions.
+- **Workspace themes & Liquid Glass.** Choose Vellum, Sage, Mulberry, or Graphite in Light or Dark mode, plus Liquid Glass controls on supported systems with Reduce Transparency and Increase Contrast fallbacks.
+- **CLI & MCP integration (Mac).** Expose literature review, Field Watch, and online search through the optional loopback-only `papyrus` CLI and Codex/MCP bridge.
+
+## [2.4] - 2026-11-18
+
+### Added
+
+- **Ask This Paper, Digest & Compare With (Mac, iPad, iPhone).** Answer questions directly from a paper’s text with verified verbatim quotes and page links.
+- **Optional OpenAI / Anthropic AI provider (BYOK).** Use your own API key in Settings → Advanced → AI Provider (off by default, requires provider consent).
+- **Widgets & What’s New on demand.** Home Screen, Lock Screen, and desktop widgets for Continue Reading and Read Later.
+
 ## [2.2] - 2026-11-09
 
 ### Added
